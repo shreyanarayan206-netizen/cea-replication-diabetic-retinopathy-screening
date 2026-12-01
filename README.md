@@ -114,4 +114,4 @@ published results, and honest reporting of replication discrepancies.
 3. Indian reference case for economic evaluations (Prinja et al.).
 
 ## Contact
-Shreya Narayan - [add email / ORCID]
+Shreya Narayan 
