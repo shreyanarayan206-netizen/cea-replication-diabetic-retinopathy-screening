@@ -1,0 +1,25 @@
+parameter,value,unit,source
+cohort_size,1000,patients,Purohit et al. 2025 (PMC12209073): hypothetical cohort of 1000 diabetic patients aged 45 years
+start_age,45,years,Purohit et al. 2025: mean age of type 2 diabetes onset cohort
+cycle_length,1,year,Purohit et al. 2025: 1-year cycle length
+time_horizon,lifetime,years,Purohit et al. 2025: lifetime horizon
+discount_rate,0.03,annual,Purohit et al. 2025: costs and consequences discounted at 3% per Indian guidelines
+wtp_threshold,2182,USD,Purohit et al. 2025: willingness-to-pay = GDP per capita 2021-22 (INR 171498)
+incidence_vtdr,0.014,per year,Purohit et al. 2025: model-estimated annual VTDR incidence 1.4% (validated against SN-DREAMS)
+progression_blind_untreated,0.20,per year,Simplified: STDR-to-blindness progression untreated (paper cites 9% for STDR; aggregated DR state requires higher rate - see README limitations)
+progression_blind_treated,0.02,per year,Purohit et al. 2025 / Kerala pilot study (Eye 2024): progression to blindness with treatment 2%
+background_mortality,0.010,per year,Purohit et al. 2025: age-specific mortality from SRS life tables (age-45 approximation)
+mortality_multiplier_blindness,2.34, ratio,Purohit et al. 2025: mortality hazard ratio for blindness
+mortality_multiplier_diabetes,1.89,ratio,Purohit et al. 2025: mortality hazard ratio for diabetes
+utility_no_dr,0.85,utility,Simplified aggregate (paper measured EQ-5D-5L utilities by DR state; see README)
+utility_dr,0.60,utility,Simplified aggregate of NPDR/PDR/macular edema utilities (paper Table S4)
+utility_blind,0.30,utility,Simplified aggregate (paper Table S4)
+cost_no_dr_annual,1.0,USD,Simplified annual diabetes care cost
+cost_dr_annual,18.0,USD,Simplified annual DR care cost (paper Table S5 treatment costs aggregated)
+cost_blind_annual,50.0,USD,Simplified annual blindness care cost
+screening_coverage,0.75,proportion,Purohit et al. 2025: screening coverage 75% based on Indian studies
+screening_sensitivity,0.90,proportion,Purohit et al. 2025 Table S2: tele-supported screening sensitivity (approximate)
+loss_followup_diagnosis,0.44,proportion,Purohit et al. 2025 Table S3: loss to follow-up for confirmatory diagnosis
+loss_followup_treatment,0.275,proportion,Purohit et al. 2025: loss to follow-up for treatment initiation
+usualcare_opportunistic_dx,0.10,proportion,Purohit et al. 2025 Table S3: 10% opportunistic diagnosis under usual care
+screen_cost_annual_pc,4.0,USD,Simplified per-capita annual programme cost in screening arm (paper Table S6 screening costs)
